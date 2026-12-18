@@ -1,5 +1,5 @@
 # Plugins
-
+hello
 This repository contains a curated collection of Codex plugin examples.
 
 Each plugin lives under `plugins/<name>/` with a required
